@@ -10,6 +10,6 @@ dependencies = [
     "docx2txt>=0.9",
     "langchain>=1.0.1",
     "langchain-community>=0.4",
-    "python-dotenv>=1.1.1",
+    "python-dotenv>=1.2.2",
     "voyageai>=0.3.5",
 ]
